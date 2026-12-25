@@ -17,12 +17,12 @@
     "@respin/security": "*",
     "@respin/support": "*",
     "@respin/ui": "*",
-    "@simplewebauthn/browser": "^14.0.0",
+    "@simplewebauthn/browser": "^14.2.0",
     "@vercel/analytics": "^2.0.1",
     "@vercel/blob": "~2.8.2",
-    "@vercel/speed-insights": "^2.1.0",
+    "@vercel/speed-insights": "^2.1.1",
     "motion": "^14.9.0",
-    "next": "^16.4.0",
+    "next": "^16.5.3",
     "qrcode": "^1.5.4",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
@@ -31,12 +31,12 @@
     "zod": "^4.6.0"
   },
   "devDependencies": {
-    "@tailwindcss/postcss": "^4.3.0",
-    "@types/node": "^22.0.0",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^22.20.8",
     "@types/qrcode": "^1.5.6",
-    "@types/react": "^19.0.0",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.0.0",
-    "postcss": "^8.5.32",
+    "postcss": "^8.5.35",
     "tailwindcss": "^4.3.0",
     "typescript": "~6.0.3"
   }
